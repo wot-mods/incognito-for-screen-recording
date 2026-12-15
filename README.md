@@ -17,6 +17,8 @@ Update: Ersetz die alte `.wotmod` durch die neue. Soll er wieder weg? Lösch ein
 
 Nimm dein Spiel auf, ohne dass dein Name, dein Clan oder dein Kontostand im Video landen: Der Mod ersetzt diese Angaben durch Platzhalter, in der Garage, im Gefecht und im Gefechtsergebnis. Du brauchst danach nichts zu schwärzen.
 
+Zum Mod gibt es ein [kurzes Video auf YouTube](https://youtu.be/c7tvxWtDDtE).
+
 **Was er verbirgt** (fünf Gruppen, jede einzeln schaltbar)
 
 - **User Infos:** dein Name (dort steht dann „Player“), auch im Gefecht und im Gefechtsergebnis, dazu deine Premium-Tage, die Freunde online und die Gefechte der Sitzung
@@ -79,6 +81,8 @@ Update: swap the old `.wotmod` for the new one. Want it gone? Just delete the `.
 
 Record your game without your name, your clan or your balance ending up in the video: the mod replaces them with placeholders, in the garage, in battle and in the battle results. Nothing to blur afterwards.
 
+There's a [short video on YouTube](https://youtu.be/c7tvxWtDDtE) about the mod.
+
 **What it hides** (five groups, each with its own switch)
 
 - **User info:** your name (it reads "Player" instead), also in battle and in the battle results, plus your premium days, the friends online and the battles of the session
@@ -140,6 +144,8 @@ The display speaks German or English, depending on your game's language. Font of
 ## Описание
 
 Записывай игру так, чтобы в видео не попали твой ник, клан и баланс: мод заменяет их заглушками в ангаре, в бою и в результатах боя. Потом ничего не нужно замазывать.
+
+О моде есть [короткое видео на YouTube](https://youtu.be/c7tvxWtDDtE).
 
 **Что он скрывает** (пять групп, каждая включается отдельно)
 
