@@ -1,0 +1,46 @@
+{
+    // All keys but placeholderName, garageOffset, toggleKey, toggleModifier and logLevel are
+    // start values: what is set in the game (the checkboxes, the dragged place, the settings
+    // behind the gear) is kept in display.json and takes precedence.
+    // true: the own name is replaced in the garage, in battle and in the battle results, and so
+    // are the premium days, the friends online and the battles of the session in the garage.
+    "hideUserInfo": false,
+    // true: the clan tag, the clan emblem in the menu and the name of the clan chat are replaced.
+    // In battle and in the battle results the own tag is removed, also from clan mates.
+    "hideClanInfo": false,
+    // true: bonds, gold, credits, free experience and the number of personal reserves are
+    // replaced.
+    "hideCurrencies": false,
+    // true: the name of the server is replaced.
+    "hideServerInfo": false,
+    // true: every player's name is replaced by placeholderName and a number, and every clan tag
+    // is removed: in battle, in its chat, in the battle results and in the lobby's contacts,
+    // chats and platoon window.
+    "hideBattleNames": false,
+    // Shown instead of the own name, 1 to 24 characters without a space at either end.
+    "placeholderName": "Player",
+    // Place of the display until it is dragged: its top left corner as [x, y] in pixels at
+    // interface scale 1, x from the middle of the screen (negative: left of it) and y from the
+    // top, each from -8000 to 8000. The default stands left of the battle button.
+    "garageOffset": [-387, 38],
+    // The dragged place: null, or the top left corner as [x, y], shares of the screen's width and
+    // height from 0.0 to 1.0.
+    "garagePosition": null,
+    // Folded look of the display: "compact" (only the hexagon button) or "expanded" (a strip with
+    // the number of hidden groups and three buttons).
+    "displayMode": "compact",
+    // Look of the display: "classic" (square, with the client's colours and fonts) or "modern".
+    "theme": "classic",
+    // Transparency of the display in percent, 0 (opaque) to 70. The settings offer steps of 10.
+    "transparency": 0,
+    // Name of the key in the client's Keys that, pressed with toggleModifier held, hides the
+    // display and shows it again. What is hidden in the garage stays hidden. An unknown name
+    // falls back to KEY_4, the 4 above the letters.
+    "toggleKey": "KEY_4",
+    // Key to hold for toggleKey: "ctrl", "shift" or "alt", the left or the right one. null:
+    // toggleKey alone.
+    "toggleModifier": "ctrl",
+    // Log level: "error" logs only errors, "info" also what the display does and each group
+    // switched. The log never holds a replaced value.
+    "logLevel": "error"
+}

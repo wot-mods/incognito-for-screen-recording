@@ -1,0 +1,13 @@
+# Changelog
+
+All notable changes to Incognito for Screen Recording are documented here.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follow [Semantic Versioning](https://semver.org/).
+
+## [1.0.0] - 2026-12-13
+
+### Added
+- Replaces personal values with placeholders, in five groups you switch on and off: user info, clan info, credits, server info and all players.
+- Works in the garage, in battle, in the battle chat, in the battle results and in the lobby's contacts, chats and platoon. With "all players" every other name shows as a numbered placeholder and all clan tags are gone.
+- A display left of the battle button with a checkbox per group, compact or expanded, in two themes.
+- Ctrl+4 hides the display and shows it again.
+- A red message and a warning sign when a group can no longer be hidden.
