@@ -1,6 +1,6 @@
 <root>
     <id>incognito-for-screen-recording</id>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <name>Incognito for Screen Recording</name>
     <description>Replaces the own name, clan tag, currencies and server name in the garage and the names and clan tags of players in battle, in the battle results, in contacts, chats and the platoon with placeholders, for screen recordings.</description>
     <wgClientSeries>2.4.2</wgClientSeries>

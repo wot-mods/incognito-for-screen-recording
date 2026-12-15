@@ -3,6 +3,11 @@
 All notable changes to Incognito for Screen Recording are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-15
+
+### Fixed
+- Platoon chat: opening the platoon window again showed the real names of earlier messages. They are now replaced like new messages, your own name included.
+
 ## [1.0.0] - 2026-12-13
 
 ### Added

@@ -292,8 +292,9 @@ class Masks(object):
                  '_initFlashValues', (), self.menu),
                 (_PLATOON + 'platoon_members_view', 'SquadMembersView', 'createContextMenu', (),
                  self.member_menu),
-                (_PLATOON + 'subview.platoon_chat_subview', 'ChatSubview', 'addMessageToView',
-                 _NAMES, self.chat_line)):
+                # Not addMessageToView: an opened chat fills itself from the channel past it.
+                (_PLATOON + 'subview.platoon_chat_subview', 'ChatSubview',
+                 '_ChatSubview__addMessage', _NAMES, self.chat_line)):
             try:
                 owner = __import__(module, fromlist=[name or ''])
                 if name:
@@ -499,15 +500,15 @@ class Masks(object):
         return createContextMenu
 
     def chat_line(self, client):
-        def addMessageToView(view, message, *args, **kwargs):
+        def addMessage(view, message, *args, **kwargs):
             try:
                 name = _players.lobby(self.cfg, message.accountName)
                 if name != message.accountName:
                     message = _Instead(message, accountName=name)
             except Exception as exc:
-                self.fail(_NAMES, 'addMessageToView', exc)
+                self.fail(_NAMES, '__addMessage', exc)
             return client(view, message, *args, **kwargs)
-        return addMessageToView
+        return addMessage
 
     def masked(self, groups, mask, value):
         if not any(self.cfg.get(group) for group in groups):
