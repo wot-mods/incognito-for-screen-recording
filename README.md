@@ -25,7 +25,7 @@ Zum Mod gibt es ein [kurzes Video auf YouTube](https://youtu.be/c7tvxWtDDtE).
 - **Clan Infos:** der Clan-Tag neben deinem Namen, das Clan-Emblem im Menü sowie Name und Fenstertitel des Clan-Chats. Im Gefecht und im Ergebnis fehlt dein Clan-Tag, auch bei deinen Clan-Kameraden.
 - **Credits:** Anleihen, Gold, Kreditpunkte und Freie EP (zwei Striche statt der Zahl) und die Zahl deiner Persönlichen Reserven
 - **Server Infos:** der Name des Servers
-- **Alle Spieler:** Im Gefecht, im Gefechtschat und im Gefechtsergebnis heißen alle anderen Spieler „Player 1“, „Player 2“ und so weiter, und alle Clan-Tags fehlen. Jeder Spieler behält seine Nummer für das ganze Gefecht. Bots behalten ihren Namen, denn hinter ihnen steht kein Spieler. In der Lobby gilt das auch für Kontakte, Chats und deinen Zug, mit eigenen Nummern: „Player 2“ im Chat ist nicht unbedingt „Player 2“ im Gefecht.
+- **Alle Spieler:** Im Gefecht, im Gefechtschat und im Gefechtsergebnis heißen alle anderen Spieler „Player 1“, „Player 2“ und so weiter, und alle Clan-Tags fehlen. Jeder Spieler behält seine Nummer für das ganze Gefecht. Bots behalten ihren Namen, denn hinter ihnen steht kein Spieler. In der Lobby gilt das auch für Kontakte, Chats und deinen Zug, mit eigenen Nummern: „Player 2“ im Chat ist nicht unbedingt „Player 2“ im Gefecht. In Ansturm kann das auch das Symbol des Spiels für anonymisierte Namen verbergen.
 
 **Was du wissen solltest**
 
@@ -90,7 +90,7 @@ There's a [short video on YouTube](https://youtu.be/c7tvxWtDDtE) about the mod.
 - **Clan info:** the clan tag next to your name, the clan emblem in the menu and the name and window title of the clan chat. In battle and in the results your clan tag is gone, also from your clan mates.
 - **Credits:** bonds, gold, credits and free XP (two dashes instead of the number) and the number of your personal reserves
 - **Server info:** the name of the server
-- **All players:** in battle, in the battle chat and in the battle results all other players are called "Player 1", "Player 2" and so on, and all clan tags are gone. Each player keeps their number for the whole battle. Bots keep their names, since there's no player behind them. In the lobby the same goes for contacts, chats and your platoon, with their own numbers: "Player 2" in a chat isn't necessarily "Player 2" in battle.
+- **All players:** in battle, in the battle chat and in the battle results all other players are called "Player 1", "Player 2" and so on, and all clan tags are gone. Each player keeps their number for the whole battle. Bots keep their names, since there's no player behind them. In the lobby the same goes for contacts, chats and your platoon, with their own numbers: "Player 2" in a chat isn't necessarily "Player 2" in battle. In Onslaught this can hide the game's anonymizer indicator.
 
 **Good to know**
 
@@ -155,7 +155,7 @@ The display speaks German or English, depending on your game's language. Font of
 - **Clan info:** тег клана рядом с ником, эмблема клана в меню, а также название и заголовок окна кланового чата. В бою и в результатах тег твоего клана пропадает, в том числе у соклановцев.
 - **Credits:** боны, золото, кредиты и свободный опыт (два штриха вместо числа) и число личных резервов
 - **Server info:** название сервера
-- **All players:** в бою, в боевом чате и в результатах боя все остальные игроки называются «Player 1», «Player 2» и так далее, а все теги кланов пропадают. У каждого игрока свой номер на весь бой. Боты сохраняют свои имена, ведь за ними не стоит игрок. В лобби то же самое действует для контактов, чатов и твоего взвода, но со своими номерами: «Player 2» в чате не обязательно «Player 2» в бою.
+- **All players:** в бою, в боевом чате и в результатах боя все остальные игроки называются «Player 1», «Player 2» и так далее, а все теги кланов пропадают. У каждого игрока свой номер на весь бой. Боты сохраняют свои имена, ведь за ними не стоит игрок. В лобби то же самое действует для контактов, чатов и твоего взвода, но со своими номерами: «Player 2» в чате не обязательно «Player 2» в бою. В режиме «Натиск» это может скрыть игровой значок анонимайзера.
 
 **Что стоит знать**
 
