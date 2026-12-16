@@ -15,21 +15,22 @@ Update: Ersetz die alte `.wotmod` durch die neue. Soll er wieder weg? Lösch ein
 
 ## Beschreibung
 
-Nimm dein Spiel auf, ohne dass dein Name, dein Clan oder dein Kontostand im Video landen: Der Mod ersetzt diese Angaben durch Platzhalter, in der Garage, im Gefecht und im Gefechtsergebnis. Du brauchst danach nichts zu schwärzen.
+Nimm dein Spiel auf, ohne dass dein Clan, dein Kontostand oder die Namen anderer Spieler im Video landen: Der Mod ersetzt diese Angaben durch Platzhalter, in der Garage, im Gefecht und im Gefechtsergebnis. Du brauchst danach nichts zu schwärzen.
 
 Zum Mod gibt es ein [kurzes Video auf YouTube](https://youtu.be/c7tvxWtDDtE).
 
 **Was er verbirgt** (fünf Gruppen, jede einzeln schaltbar)
 
-- **User Infos:** dein Name (dort steht dann „Player“), auch im Gefecht und im Gefechtsergebnis, dazu deine Premium-Tage, die Freunde online und die Gefechte der Sitzung
+- **User Infos:** deine Premium-Tage, die Freunde online und die Gefechte der Sitzung
 - **Clan Infos:** der Clan-Tag neben deinem Namen, das Clan-Emblem im Menü sowie Name und Fenstertitel des Clan-Chats. Im Gefecht und im Ergebnis fehlt dein Clan-Tag, auch bei deinen Clan-Kameraden.
 - **Credits:** Anleihen, Gold, Kreditpunkte und Freie EP (zwei Striche statt der Zahl) und die Zahl deiner Persönlichen Reserven
 - **Server Infos:** der Name des Servers
-- **Alle Spieler:** Im Gefecht, im Gefechtschat und im Gefechtsergebnis heißen alle Spieler „Player 1“, „Player 2“ und so weiter, und alle Clan-Tags fehlen. Jeder Spieler behält seine Nummer für das ganze Gefecht. Bots behalten ihren Namen, denn hinter ihnen steht kein Spieler. In der Lobby gilt das auch für Kontakte, Chats und deinen Zug, mit eigenen Nummern: „Player 2“ im Chat ist nicht unbedingt „Player 2“ im Gefecht.
+- **Alle Spieler:** Im Gefecht, im Gefechtschat und im Gefechtsergebnis heißen alle anderen Spieler „Player 1“, „Player 2“ und so weiter, und alle Clan-Tags fehlen. Jeder Spieler behält seine Nummer für das ganze Gefecht. Bots behalten ihren Namen, denn hinter ihnen steht kein Spieler. In der Lobby gilt das auch für Kontakte, Chats und deinen Zug, mit eigenen Nummern: „Player 2“ im Chat ist nicht unbedingt „Player 2“ im Gefecht.
 
 **Was du wissen solltest**
 
 - Nach der Installation ist noch nichts verborgen. Setz in der Card die Haken für das, was du verbergen willst. Deine Wahl bleibt auch nach einem Neustart.
+- Dein eigener Name bleibt immer sichtbar. Mods dürfen ihn nicht verbergen.
 - Der Mod ändert nur, was dein Bildschirm zeigt. Konto, Chat und Zug laufen normal weiter, und andere Spieler sehen dich wie immer.
 - Er wirkt in der Garage (Kopfzeile, Fußzeile, Menü), im Gefecht (Spielerlisten, Chat, Meldungen), im Gefechtsergebnis mit der Teamauswertung und in Kontakten, Chats und Zug. In anderen Fenstern wie Konto-Übersicht, Wehrpass, Shop und Clan-Portal verbirgt er nichts.
 - Was jemand in den Chat tippt, bleibt stehen. Der Mod ersetzt nur den Namen vor der Nachricht.
@@ -79,21 +80,22 @@ Update: swap the old `.wotmod` for the new one. Want it gone? Just delete the `.
 
 ## Description
 
-Record your game without your name, your clan or your balance ending up in the video: the mod replaces them with placeholders, in the garage, in battle and in the battle results. Nothing to blur afterwards.
+Record your game without your clan, your balance or other players' names ending up in the video: the mod replaces them with placeholders, in the garage, in battle and in the battle results. Nothing to blur afterwards.
 
 There's a [short video on YouTube](https://youtu.be/c7tvxWtDDtE) about the mod.
 
 **What it hides** (five groups, each with its own switch)
 
-- **User info:** your name (it reads "Player" instead), also in battle and in the battle results, plus your premium days, the friends online and the battles of the session
+- **User info:** your premium days, the friends online and the battles of the session
 - **Clan info:** the clan tag next to your name, the clan emblem in the menu and the name and window title of the clan chat. In battle and in the results your clan tag is gone, also from your clan mates.
 - **Credits:** bonds, gold, credits and free XP (two dashes instead of the number) and the number of your personal reserves
 - **Server info:** the name of the server
-- **All players:** in battle, in the battle chat and in the battle results all players are called "Player 1", "Player 2" and so on, and all clan tags are gone. Each player keeps their number for the whole battle. Bots keep their names, since there's no player behind them. In the lobby the same goes for contacts, chats and your platoon, with their own numbers: "Player 2" in a chat isn't necessarily "Player 2" in battle.
+- **All players:** in battle, in the battle chat and in the battle results all other players are called "Player 1", "Player 2" and so on, and all clan tags are gone. Each player keeps their number for the whole battle. Bots keep their names, since there's no player behind them. In the lobby the same goes for contacts, chats and your platoon, with their own numbers: "Player 2" in a chat isn't necessarily "Player 2" in battle.
 
 **Good to know**
 
 - After installing, nothing is hidden yet. Tick the boxes in the card for what you want to hide. Your choice stays after a restart.
+- Your own name always stays visible. Mods are not allowed to hide it.
 - The mod only changes what your screen shows. Account, chat and platoon keep working as before, and other players see you as always.
 - It works in the garage (header, footer, menu), in battle (player lists, chat, messages), in the battle results with the team table and in contacts, chats and the platoon. In other windows such as the account overview, the service record, the shop and the clan portal it hides nothing.
 - What someone types into the chat stays. The mod only replaces the name in front of the message.
@@ -143,21 +145,22 @@ The display speaks German or English, depending on your game's language. Font of
 
 ## Описание
 
-Записывай игру так, чтобы в видео не попали твой ник, клан и баланс: мод заменяет их заглушками в ангаре, в бою и в результатах боя. Потом ничего не нужно замазывать.
+Записывай игру так, чтобы в видео не попали твой клан, баланс и ники других игроков: мод заменяет их заглушками в ангаре, в бою и в результатах боя. Потом ничего не нужно замазывать.
 
 О моде есть [короткое видео на YouTube](https://youtu.be/c7tvxWtDDtE).
 
 **Что он скрывает** (пять групп, каждая включается отдельно)
 
-- **User info:** твой ник (вместо него стоит «Player»), в том числе в бою и в результатах боя, а ещё дни премиума, друзья в сети и бои за сессию
+- **User info:** дни премиума, друзья в сети и бои за сессию
 - **Clan info:** тег клана рядом с ником, эмблема клана в меню, а также название и заголовок окна кланового чата. В бою и в результатах тег твоего клана пропадает, в том числе у соклановцев.
 - **Credits:** боны, золото, кредиты и свободный опыт (два штриха вместо числа) и число личных резервов
 - **Server info:** название сервера
-- **All players:** в бою, в боевом чате и в результатах боя все игроки называются «Player 1», «Player 2» и так далее, а все теги кланов пропадают. У каждого игрока свой номер на весь бой. Боты сохраняют свои имена, ведь за ними не стоит игрок. В лобби то же самое действует для контактов, чатов и твоего взвода, но со своими номерами: «Player 2» в чате не обязательно «Player 2» в бою.
+- **All players:** в бою, в боевом чате и в результатах боя все остальные игроки называются «Player 1», «Player 2» и так далее, а все теги кланов пропадают. У каждого игрока свой номер на весь бой. Боты сохраняют свои имена, ведь за ними не стоит игрок. В лобби то же самое действует для контактов, чатов и твоего взвода, но со своими номерами: «Player 2» в чате не обязательно «Player 2» в бою.
 
 **Что стоит знать**
 
 - Сразу после установки ничего не скрыто. Отметь в карточке флажками то, что хочешь скрыть. Твой выбор сохраняется и после перезапуска.
+- Твой собственный ник всегда остаётся видимым. Модам запрещено его скрывать.
 - Мод меняет только то, что показывает твой экран. Аккаунт, чат и взвод работают как обычно, а другие игроки видят тебя как всегда.
 - Он работает в ангаре (верхняя панель, нижняя панель, меню), в бою (списки игроков, чат, сообщения), в результатах боя с командной таблицей и в контактах, чатах и взводе. В других окнах, например в обзоре аккаунта, послужном списке, магазине и на портале клана, он ничего не скрывает.
 - То, что кто-то пишет в чат, остаётся как есть. Мод заменяет только ник перед сообщением.

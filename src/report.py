@@ -2,7 +2,7 @@ _TEXTS = {
     'en': {
         'pill': u'{0} / {1} ACTIVE', 'active': u'ACTIVE', 'short': u'NOT ACTIVE', 'hide': u'HIDE',
         'names': (u'User info', u'Clan info', u'Credits', u'Server info', u'All players'),
-        'details': (u'Name, premium days, friends, battles', u'Clan tag, emblem, clan chat',
+        'details': (u'Premium days, friends, battles', u'Clan tag, emblem, clan chat',
                     u'Bonds, gold, credits, free XP', u'Server name',
                     u'Names and clans of other players'),
         'failed': u'Protection not active', 'warnTitle': u'PROTECTION NOT ACTIVE',
@@ -16,13 +16,14 @@ _TEXTS = {
         # "||" splits the blocks, "|" their lines: the heading, then lines that fit 280 px.
         'help': (u'MOVE|Hold Ctrl and drag the display with|the left mouse button.||'
                  u'HIDE|Each checked group shows a placeholder|instead of the real value.||'
+                 u'YOUR NAME|Your own name always stays visible.|Mods are not allowed to hide it.||'
                  u'HIDE THE DISPLAY|{0} hides the display and shows|it again. Hidden groups stay hidden.||'
                  u'LIMITS|Shop and clan portal are web pages|in the game. The mod cannot reach them.'),
     },
     'de': {
         'pill': u'{0} / {1} AKTIV', 'active': u'AKTIV', 'short': u'NICHT AKTIV', 'hide': u'VERBERGEN',
         'names': (u'User Infos', u'Clan Infos', u'Credits', u'Server Infos', u'Alle Spieler'),
-        'details': (u'Name, Premium-Tage, Freunde, Gefechte', u'Clan-Tag, Emblem, Clan-Chat',
+        'details': (u'Premium-Tage, Freunde, Gefechte', u'Clan-Tag, Emblem, Clan-Chat',
                     u'Anleihen, Gold, Kreditpunkte, Freie EP', u'Name des Servers',
                     u'Namen und Clans anderer Spieler'),
         'failed': u'Schutz nicht aktiv', 'warnTitle': u'SCHUTZ NICHT AKTIV',
@@ -35,6 +36,7 @@ _TEXTS = {
         'no': u'NEIN', 'ctrl': u'Strg', 'shift': u'Umschalt', 'alt': u'Alt',
         'help': (u'VERSCHIEBEN|Strg-Taste halten und die Anzeige|mit der linken Maustaste ziehen.||'
                  u'VERBERGEN|Jede Gruppe mit Haken zeigt einen|Platzhalter statt des echten Werts.||'
+                 u'DEIN NAME|Dein eigener Name bleibt immer sichtbar.|Mods dürfen ihn nicht verbergen.||'
                  u'ANZEIGE AUSBLENDEN|{0} blendet die Anzeige aus|und wieder ein. Was verborgen ist,|bleibt verborgen.||'
                  u'GRENZEN|Shop und Clan-Portal sind Webseiten|im Spiel. Der Mod erreicht sie nicht.'),
     },

@@ -3,6 +3,11 @@
 All notable changes to Incognito for Screen Recording are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.2] - 2026-12-16
+
+### Changed
+- Your own name always stays visible. "User info" no longer replaces it, and "All players" replaces only the names of other players. The info page of the display says so.
+
 ## [1.0.1] - 2026-12-15
 
 ### Fixed

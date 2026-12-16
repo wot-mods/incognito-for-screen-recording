@@ -1,6 +1,6 @@
 """Compiles the card film card/*.hx with Haxe into resources/gui/flash/incognito-for-screen-recording/.
 
-The font is Inter SemiBold (Google Font, SIL OFL 1.1) from the Windows font folder or --font.
+The font is Inter SemiBold (Google Font, SIL OFL 1.1) from FONT_FOLDER, a Windows font folder or --font.
 Haxe is not versioned: the folder in HAXE under wotmod-helper/_tools/vendor, or --haxe.
 Reads sources and font, writes only card.swf.
 """
@@ -20,6 +20,7 @@ SOURCE = HERE / "card"
 OUT = HERE / "resources" / "gui" / "flash" / "incognito-for-screen-recording" / "card.swf"
 HAXE = HERE.parents[1] / "wotmod-helper" / "_tools" / "vendor" / "haxe-4.3.7" / "haxe.exe"
 FONT = "Inter-SemiBold.ttf"
+FONT_FOLDER = HERE.parents[1] / "wotmod-helper" / "_tools" / "vendor" / "inter-3.019"
 # Inter 3.019: another release changes glyphs and metrics.
 FONT_SHA256 = "b0b540e69bf6717016e33874670e09acf4bffc2ca3f4c1cf174a4ff696308c65"
 # Gives SWF 11, the version of the client's films.
@@ -34,11 +35,13 @@ SIZE = (464, 464)
 def find_font(path=None):
     if path:
         return Path(path)
-    for folder in (os.environ.get("WINDIR", r"C:\Windows") + r"\Fonts",
+    for folder in (FONT_FOLDER,
+                   os.environ.get("WINDIR", r"C:\Windows") + r"\Fonts",
                    os.environ.get("LOCALAPPDATA", "") + r"\Microsoft\Windows\Fonts"):
         if (Path(folder) / FONT).is_file():
             return Path(folder) / FONT
-    raise ValueError("%s nicht gefunden (Google Fonts, Familie Inter). Pfad mit --font angeben." % FONT)
+    raise ValueError("%s fehlt in %s und im Windows-Schriftordner. Pfad mit --font angeben."
+                     % (FONT, FONT_FOLDER))
 
 
 def import_fontlib(data):
@@ -84,7 +87,8 @@ def compile_card(haxe, font, main="Card", size=SIZE, extra=None, fontlib=True):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
-    parser.add_argument("--font", help="Pfad zu %s (Standard: Windows-Schriftordner)" % FONT)
+    parser.add_argument("--font",
+                        help="Pfad zu %s (Standard: _tools/vendor, sonst Windows-Schriftordner)" % FONT)
     parser.add_argument("--haxe", type=Path, default=HAXE, help="Pfad zu haxe.exe")
     args = parser.parse_args()
     if not args.haxe.is_file():

@@ -2,9 +2,8 @@ import weakref
 
 _MODELS = 'gui.impl.gen.view_models.'
 _CLAN_CHANNEL = u'Clan'
-_NAMES = ('hideUserInfo', 'hideBattleNames')
+_NAMES = ('hideBattleNames',)
 _CLANS = ('hideClanInfo', 'hideBattleNames')
-_PEOPLE = ('hideUserInfo', 'hideClanInfo', 'hideBattleNames')
 _TAG = re.compile(r' ?\[([^\]]*)\]')
 # A chat channel keeps up to 100 lines: room for ten of them.
 _LINES = 1000
@@ -61,9 +60,7 @@ class Players(object):
                     self.names.setdefault(info[key], number)
 
     def label(self, cfg, number):
-        if number:
-            return u'%s %d' % (cfg['placeholderName'], number)
-        return cfg['placeholderName']
+        return u'%s %d' % (cfg['placeholderName'], number)
 
     def shown(self, cfg, number, value):
         text = self.label(cfg, number)
@@ -103,9 +100,8 @@ class Players(object):
         return real
 
     def hidden(self, cfg, number):
-        if number is None or number < 0:
-            return False
-        return bool(cfg.get('hideBattleNames') or (number == 0 and cfg.get('hideUserInfo')))
+        # Never the own name: a recording has to show whose it is.
+        return bool(number and number > 0 and cfg.get('hideBattleNames'))
 
     def number(self, cfg, value):
         number = self.names.get(value)
@@ -163,10 +159,6 @@ class _Instead(object):
 _players = Players()
 
 
-def _placeholder(cfg, value):
-    return cfg['placeholderName']
-
-
 def _own_clan(cfg, value):
     _players.clan = value or _players.clan
     return ''
@@ -183,8 +175,6 @@ def _channel(cfg, value):
 # Module below _MODELS, class, setter, groups, and what the page gets instead while one of the
 # groups is hidden: a value, or a function of the config and the real value.
 MASKS = (
-    ('views.lobby.page.header.user_info_model', 'UserInfoModel', 'setUserName',
-     ('hideUserInfo',), _placeholder),
     ('views.lobby.page.header.user_info_model', 'UserInfoModel', 'setEmail', ('hideUserInfo',),
      ''),
     ('views.lobby.page.header.premium_account_subscription_model',
@@ -272,10 +262,10 @@ class Masks(object):
                 (_TOOLTIPS, 'BattleResultsCriticalDamageTooltipView', '__init__', (),
                  self.lookup),
                 # Most names of the lobby: chat lines, channel members, invites, platoon.
-                ('gui.lobby_context', 'LobbyContext', 'getPlayerFullName', _PEOPLE,
+                ('gui.lobby_context', 'LobbyContext', 'getPlayerFullName', _CLANS,
                  self.full_name),
                 # Contacts, their search and the window for platoon invites.
-                (_CONTACTS, 'ContactConverter', 'makeBaseUserProps', _PEOPLE, self.contact),
+                (_CONTACTS, 'ContactConverter', 'makeBaseUserProps', _CLANS, self.contact),
                 (_CONTACTS, None, 'makeClanFullName', _CLANS, self.clan_group),
                 ('gui.shared.tooltips.common', 'ContactTooltipData',
                  '_ContactTooltipData__makeUnitStr', _CLANS, self.unit),
@@ -284,9 +274,9 @@ class Masks(object):
                 # Not getFullName: the footer's setter would keep "Clan" as the real name.
                 ('messenger.gui.Scaleform.meta.ChannelWindowMeta', 'ChannelWindowMeta',
                  'as_setTitleS', ('hideClanInfo',), self.title),
-                ('messenger.gui.Scaleform.channels.layout', 'LobbyLayout', 'addMessage', _PEOPLE,
+                ('messenger.gui.Scaleform.channels.layout', 'LobbyLayout', 'addMessage', _CLANS,
                  self.stored_line),
-                ('messenger.gui.Scaleform.channels.layout', 'LobbyLayout', 'getHistory', _PEOPLE,
+                ('messenger.gui.Scaleform.channels.layout', 'LobbyLayout', 'getHistory', _CLANS,
                  self.history),
                 ('gui.Scaleform.daapi.view.lobby.user_cm_handlers', 'BaseUserCMHandler',
                  '_initFlashValues', (), self.menu),
@@ -380,7 +370,7 @@ class Masks(object):
                 pName = _players.lobby(self.cfg, pName, dbID)
                 clanAbbrev = _players.clan_tag(self.cfg, clanAbbrev)
             except Exception as exc:
-                self.fail(_PEOPLE, 'getPlayerFullName', exc)
+                self.fail(_CLANS, 'getPlayerFullName', exc)
             return client(context, pName, clanInfo, clanAbbrev, *args, **kwargs)
         return getPlayerFullName
 
@@ -394,7 +384,7 @@ class Masks(object):
                                                             contact.getID()),
                              clanAbbrev=_players.clan_tag(self.cfg, props.get('clanAbbrev')))
             except Exception as exc:
-                self.fail(_PEOPLE, 'makeBaseUserProps', exc)
+                self.fail(_CLANS, 'makeBaseUserProps', exc)
             return props
         return classmethod(makeBaseUserProps)
 
@@ -455,7 +445,7 @@ class Masks(object):
                 if len(self.order) > _LINES:
                     self.lines.pop(self.order.pop(0), None)
             except Exception as exc:
-                self.fail(_PEOPLE, 'addMessage', exc)
+                self.fail(_CLANS, 'addMessage', exc)
             return result
         return addMessage
 
@@ -466,7 +456,7 @@ class Masks(object):
             try:
                 return [self.again(layout, line) for line in lines]
             except Exception as exc:
-                self.fail(_PEOPLE, 'getHistory', exc)
+                self.fail(_CLANS, 'getHistory', exc)
                 return lines
         return getHistory
 
